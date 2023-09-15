@@ -11,3 +11,8 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/ae6dcca5-8644-4319-b969-776398afea08)
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/templates/json-templates)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/templates/index.json)
+
+## Gift card template which is not a JSON, but a Liquid file separated from others
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/64e8cdf0-f186-4fc8-bf39-b8c9cfb05612)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/templates/gift-card-liquid)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/templates/gift_card.liquid)
