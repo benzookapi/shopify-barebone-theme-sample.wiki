@@ -1,6 +1,13 @@
 # [Layouts](https://shopify.dev/docs/themes/architecture/layouts)
 
-## Header / Body / Footer parts with section groups and theme global setting to apply your local fonts to your storefront
+## Header / Body / Footer parts with section groups and theme global setting to apply your local fonts
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/d40586e7-1cd2-42fd-a1c4-33f3fb9add99)
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/section-groups)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/layout/theme.liquid)
+
+# [Templates](https://shopify.dev/docs/themes/architecture/templates)
+
+## Home (index), collection, product, cart page editing
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/ae6dcca5-8644-4319-b969-776398afea08)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/templates/json-templates)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/templates/index.json)
