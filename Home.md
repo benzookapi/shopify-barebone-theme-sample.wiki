@@ -30,8 +30,14 @@
 - [Dev. doc](https://shopify.dev/docs/themes/best-practices/templates-sections-blocks)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/product.liquid)
 
-
 ## Work with theme app extensions
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/3e964914-c78b-4a21-99e2-868cb3e3c735)
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/sections/app-blocks)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/product.liquid)
+
+## Work with line item properties, selling plans, cart notes and attributes
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/d46b2fb2-1ad9-4f04-a219-66ff151415df)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/templates/product)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/templates/cart)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/product.liquid)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/cart.liquid)
