@@ -16,3 +16,11 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/64e8cdf0-f186-4fc8-bf39-b8c9cfb05612)
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/templates/gift-card-liquid)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/templates/gift_card.liquid)
+
+# [Sections](https://shopify.dev/docs/themes/architecture/sections)
+
+## How sections and blocks work
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/ab13b0dd-3ec0-41be-a190-eff18e04dfb2)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/sections/section-schema)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/home_page.liquid)
+### Note that section insertion is handled by the theme editor, but blocks in sections are by your section liquid code.
