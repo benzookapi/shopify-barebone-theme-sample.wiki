@@ -46,3 +46,5 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/db67153e-ab58-4173-ac82-3dc997611ab2)
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/section-groups#contextual-section-groups)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/header_group.context.b2b.json)
+
+# [Internationalization](https://shopify.dev/docs/themes/markets/multiple-currencies-languages)
