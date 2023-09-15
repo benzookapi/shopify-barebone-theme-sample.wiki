@@ -29,3 +29,9 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/783fc6d9-51eb-43be-b3fe-945ed7f30d70)
 - [Dev. doc](https://shopify.dev/docs/themes/best-practices/templates-sections-blocks)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/product.liquid)
+
+
+## Work with theme app extensions
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/3e964914-c78b-4a21-99e2-868cb3e3c735)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/sections/app-blocks)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/product.liquid)
