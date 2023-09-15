@@ -23,4 +23,4 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/ab13b0dd-3ec0-41be-a190-eff18e04dfb2)
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/sections/section-schema)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/home_page.liquid)
-- *Note that section insertion is handled by the theme editor based on template json configuration, but blocks in sections are by your section liquid code.
+- *Note that section insertion is handled by the theme editor based on its template json configuration, but blocks are by your section liquid code.
