@@ -58,4 +58,5 @@
 ## Storefront localization
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/f73eeada-be6a-4ce5-8892-7166e0f3bbb9)
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/locales/storefront-locale-files)
-- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/locales/en.default.schema.json)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/locales/en.default.json)
+- See [TIPS](https://github.com/benzookapi/shopify-barebone-theme-sample#tips), too
