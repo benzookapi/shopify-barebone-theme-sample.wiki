@@ -67,7 +67,7 @@
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/header.liquid)
 - See [TIPS](https://github.com/benzookapi/shopify-barebone-theme-sample#tips), too
 
-# [Ajax API](https://shopify.dev/docs/api/ajax)
+# [Ajax API](https://shopify.dev/docs/api/ajax) and [site navigation](https://shopify.dev/docs/themes/navigation-search)
 
 ## Storefront search
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/5cd65a8b-05b5-4faa-8b3a-148fe4a8d62f)
