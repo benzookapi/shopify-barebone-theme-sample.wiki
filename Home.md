@@ -80,4 +80,4 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/a213f618-787b-4f01-9f32-3246725d28be)
 - [Dev. doc](https://shopify.dev/docs/api/ajax/reference/product-recommendations)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/product.liquid)
-
+- See [TIPS](https://github.com/benzookapi/shopify-barebone-theme-sample#tips), too
