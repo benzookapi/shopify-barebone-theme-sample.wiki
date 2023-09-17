@@ -60,3 +60,10 @@
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/locales/storefront-locale-files)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/locales/en.default.json)
 - See [TIPS](https://github.com/benzookapi/shopify-barebone-theme-sample#tips), too
+
+## Currency change
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/0519a47a-d565-472b-94e0-734414c20d38)
+- [Dev. doc](https://shopify.dev/docs/themes/markets/multiple-currencies-languages)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/header.liquid)
+- See [TIPS](https://github.com/benzookapi/shopify-barebone-theme-sample#tips), too
+
