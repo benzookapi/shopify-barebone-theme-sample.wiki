@@ -28,6 +28,7 @@
 ## How section schema settings get changed with dynamic sources and applied to the storefront
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/783fc6d9-51eb-43be-b3fe-945ed7f30d70)
 - [Dev. doc](https://shopify.dev/docs/themes/best-practices/templates-sections-blocks)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/settings/dynamic-sources)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/product.liquid)
 
 ## Work with theme app extensions
@@ -52,4 +53,9 @@
 ## Theme editor localization
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/7d934318-9f51-41af-b1ca-0926e35a0a8d)
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/locales/schema-locale-files)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/locales/en.default.schema.json)
+
+## Storefront localization
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/f73eeada-be6a-4ce5-8892-7166e0f3bbb9)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/locales/storefront-locale-files)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/locales/en.default.schema.json)
