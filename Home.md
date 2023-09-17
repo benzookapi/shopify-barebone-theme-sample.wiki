@@ -67,9 +67,17 @@
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/header.liquid)
 - See [TIPS](https://github.com/benzookapi/shopify-barebone-theme-sample#tips), too
 
-# [Ajax API](https://shopify.dev/docs/api/ajax) and [site navigation](https://shopify.dev/docs/themes/navigation-search)
+# [Site navigation](https://shopify.dev/docs/themes/navigation-search)
 
 ## Storefront search
 [Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/5cd65a8b-05b5-4faa-8b3a-148fe4a8d62f)
 - [Dev. doc](https://shopify.dev/docs/themes/navigation-search/search)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/header.liquid)
+
+# [Ajax API](https://shopify.dev/docs/api/ajax)
+
+## Product recommendation
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/a213f618-787b-4f01-9f32-3246725d28be)
+- [Dev. doc](https://shopify.dev/docs/api/ajax/reference/product-recommendations)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/product.liquid)
+
