@@ -47,4 +47,9 @@
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/section-groups#contextual-section-groups)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/header_group.context.b2b.json)
 
-# [Internationalization](https://shopify.dev/docs/themes/markets/multiple-currencies-languages)
+# [Internationalization](https://shopify.dev/docs/themes/markets)
+
+## Theme editor localization
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/7d934318-9f51-41af-b1ca-0926e35a0a8d)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/locales/schema-locale-files)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/locales/en.default.schema.json)
