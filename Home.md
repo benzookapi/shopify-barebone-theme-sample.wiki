@@ -49,7 +49,7 @@
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/header_group.context.b2b.json)
 
 ## How to create a portable section with section index and location (template name)
-[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/30af3d88-93b8-4f57-b0a3-a4bb3ca14d9f)\
+[Demo](https://github.com/benzookapi/shopify-barebone-theme-sample/assets/899580/30af3d88-93b8-4f57-b0a3-a4bb3ca14d9f)
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/sections/section-schema#presets)
 - [Dev. doc](https://shopify.dev/docs/api/liquid/objects/section)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-theme-sample/blob/main/sections/list-collections.liquid)
