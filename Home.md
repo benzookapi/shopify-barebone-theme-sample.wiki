@@ -90,6 +90,8 @@
 - [Get the code](../blob/main/sections/product.liquid)
 - See [TIPS](../#tips), too
 
+# Other effective use cases
+
 ## Customer-specific product filtering with metafields (member-only storefront)
 [Demo](https://github.com/user-attachments/assets/7b5f8c67-ead2-47ff-83d9-fd132f1f96f7)
 - [Dev. doc](https://shopify.dev/docs/api/liquid/objects/metafield)
