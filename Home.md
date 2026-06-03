@@ -98,5 +98,6 @@
 - *A customer metafield (`custom.access_code`) is matched against a product list metafield (`custom.access_codes`). Only products containing the customer's code are displayed on collection and search pages, enabling a member-only storefront experience using pure Liquid — no app required.*
 
 
-https://github.com/user-attachments/assets/3fb33039-d208-424f-8ffe-646056f57a10
+
+https://github.com/user-attachments/assets/1faa5dd9-d51b-4af3-a702-5f2f05463e8f
 
