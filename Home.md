@@ -97,9 +97,13 @@
 - [Get the code](../blob/main/sections/customer_filtered_search.liquid)
 - *A customer metafield (`custom.access_code`) is matched against a product list metafield (`custom.access_codes`). Only products containing the customer's code are displayed on collection and search pages, enabling a member-only storefront experience using pure Liquid — no app required.*
 
-
-
-
-https://github.com/user-attachments/assets/d0950720-6bdf-42c1-b5e2-683ed9552cf5
+## Breadcrumb menu with collections, product categories, and metafields
+[Demo](https://github.com/user-attachments/assets/d0950720-6bdf-42c1-b5e2-683ed9552cf5)
+- [Dev. doc](https://shopify.dev/docs/themes/navigation-search/navigation)
+- [Dev. doc](https://shopify.dev/docs/api/liquid/objects/linklist)
+- [Read the docs](../blob/main/docs/breadcrumbs.md)
+- [Get the code](../blob/main/sections/breadcrumbs.liquid)
+- [Get the code](../blob/main/snippets/breadcrumbs.liquid)
+- [Get the code](../blob/main/docs/setup-breadcrumb-taxonomy.js)
 
 
